@@ -16,6 +16,22 @@
     "bibtex": "@article{picard2020division,\n  title={Division of an Iliac Crest Bone Biopsy Specimen to Allow Histomorphometry, Immunohistochemical, Molecular Analysis, and Tissue Banking: Technical Aspect and Applications},\n  author={Picard, S and Mayemba, CN and Ung, RV and Martel, S and Mac-Way, F},\n  journal={JBMR Plus},\n  year={2020},\n  doi={10.1002/jbm4.10424},\n  pmid={33354645}\n}"
   },
   {
+    "id": "mayemba-2026-spatial-phospho-ihc-tma",
+    "type": "preprint",
+    "typeLabel": "Manuscript / Preprint-Ready",
+    "year": 2026,
+    "title": "Multi-Cohort Clinical Phosphoproteomics and Pan-Epithelial Proteogenomics Elucidate a Co-Regulated K8-pS73 / K8-pS431 / Hsp27-pS82 / Bcl-xL Stress-Survival Axis Linked to Stromal Immune Exclusion and Guide Multiplex Phospho-IHC Tissue Microarray Co-Mapping",
+    "authors": "Mayemba CN, InS BioMedicine Translational Research Group",
+    "journal": "InS BioMedicine Working Paper (Bioanalysis & bioRxiv Submission Candidate)",
+    "volume": "CPTAC BRCA/COAD (N=210-232), TCGA Pan-Epithelial 10 Cancers (N=5,262), ClinicalTrials.gov (N=229)",
+    "doi": "",
+    "pmid": "",
+    "url": "https://github.com/InS-BioMedicine",
+    "tags": ["Spatial Phosphoproteomics", "Multiplex Phospho-IHC", "TMA", "K8-pS73", "K8-pS431", "Hsp27-pS82", "Bcl-xL", "CD8+ T Cells", "Digital Pathology", "Biopathology"],
+    "abstract": "Integrates CPTAC MS-phosphoproteomics (BRCA, COAD; n=210 complete 4-marker overlap), TCGA PanCanAtlas RPPA and survival cohorts across 10 epithelial carcinomas (n=5,097; 1,519 OS events), and ClinicalTrials.gov API v2 (n=229 trials). Demonstrates stoichiometry-preserved K8-pS73/K8-pS431 co-phosphorylation (rho=+0.599, p=7.37e-22) bridging Hsp27-pS82 and Bcl-xL protein, strong coupling to TGF-beta/CAF stromal exclusion (rho=+0.347, p=1.39e-7), purity-adjusted CD8A protein depletion (K8-pS431 partial rho=-0.435, p=1.0e-6), and adverse Q1 (Shielded Cold) overall survival (adjusted HR=1.234, p=0.0055; PAAD HR=1.370). Delivers a statistically powered (N=100-195 cores/cohort), cold-ischemia-controlled 6-plex Opal/TSA multiplex phospho-IHC TMA SOP and QuPath/Python digital pathology pipeline.",
+    "bibtex": "@unpublished{mayemba2026spatialphosphoihc,\n  title={Multi-Cohort Clinical Phosphoproteomics and Pan-Epithelial Proteogenomics Elucidate a Co-Regulated K8-pS73 / K8-pS431 / Hsp27-pS82 / Bcl-xL Stress-Survival Axis Linked to Stromal Immune Exclusion and Guide Multiplex Phospho-IHC Tissue Microarray Co-Mapping},\n  author={Mayemba, Christian Ndofusu},\n  year={2026},\n  note={InS BioMedicine (Bioanalysis / bioRxiv Submission Candidate)}\n}"
+  },
+  {
     "id": "mayemba-2026-k8-hspb1-ptm",
     "type": "preprint",
     "typeLabel": "Manuscript / Preprint-Ready",
